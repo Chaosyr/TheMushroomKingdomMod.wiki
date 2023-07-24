@@ -36,7 +36,3 @@ The majority of the pelts are for the Mushroom Kingdom however theres a few that
 |creator.MushroomPelts|Block Pelt|5|0|True|8|![image](https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Block%20Pelt.png)|
 |creator.MushroomPelts|Star Bits|3|0|True|8|![image](https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Star%20Bits.png)|
 |creator.MushroomPelts|Shine Sprite|11|0|True|4|![image](https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Shine%20Sprite.png)|
-
-## Cards:
-
-All pelts are 0/2's for free with the exception of the tribe based ones.
