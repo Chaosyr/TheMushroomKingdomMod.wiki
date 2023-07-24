@@ -4,8 +4,8 @@
 
 |Track Index|Name|Audio|
 |:-|:-|:-|
-|9|01 Nintendo Logo.mp3|https://github.com/SaxbyMod/TheMushroomKingdomMod/assets/102002463/0ba53e3d-8b95-4e58-bbca-774e2df6376c|
-|10|02 Title.mp3|
+|9|01 Nintendo Logo.mp3|https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/SuperMarioWorldOST/Music/01%20Nintendo%20Logo.mp3|
+|10|02 Title.mp3|https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/SuperMarioWorldOST/Music/01%20Title%20.mp3|
 |11|03 Yoshi's Island.mp3|
 |12|04 Wandering the Plains.mp3|
 |13|05 Vanilla Dome.mp3|
