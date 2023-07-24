@@ -7,7 +7,7 @@ The majority of the pelts are for the Mushroom Kingdom however theres a few that
 |GUID|Name|Base Cost|Extra Sigils|Available At Trader|Cards To Choose|Icon|
 |:-:|:-|:-|:-|:-|:-|:-|
 |creator.MushroomPelts|Blaster Pelt|5|0|True|8|![image](https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Blaster%20Pelt.png)|
-|creator.MushroomPelts|Power Moon|7|1|True|8|https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Power%20Moon.png|
+|creator.MushroomPelts|Power Moon|7|1|True|8|![image](https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Power%20Moon.png)|
 |creator.MushroomPelts|Wiggler Pelt|5|0|True|8|https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Wiggler%20Pelt.png|
 |creator.MushroomPelts|Waddlewing Pelt|5|0|True|8|https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Waddlewing%20Pelt.png|
 |creator.MushroomPelts|Thwomp Pelt|5|0|True|8|https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Tribal_Pelts_Mushroom_Enhanced/Art/Thwomp%20Pelt.png|
