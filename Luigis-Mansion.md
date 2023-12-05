@@ -1,3 +1,4 @@
 To Come
-|ICON|GUID|NAME|POWER/VARIABLE|HEALTH/VARIABLE|SIGILS|TRAITS/SPECIAL ABILITYS|TOKEN|IN GAME DESCRIPTION|
-|-|-|-|-|-|-|-|-|-|
+| ICON | NAME | POWER | HEALTH | SIGILS | TRAITS | SPECIAL ABILITYS | TOKEN | IN GAME DESCRIPTION |
+| - | :- | :- | :- | :- | :- | :- | :- | :- |
+| ![image](https://github.com/SaxbyMod/TheMushroomKingdomMod/blob/main/Mario%20Pack%20Collection/Yoshi's%20Island%20Expansion%20Pack/Artwork/Act%201%20Portraits/Crazee%20Dayzee.png) |  |  |  |  |  |  |  |  |
