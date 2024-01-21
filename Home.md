@@ -2,4 +2,4 @@ Welcome to the wiki! its a wip
 
 Gramophone Mod:
 
-![alt-image](https://gcdn.thunderstore.io/live/repository/icons/SpookyTeam-Super_Mario_World_OST_Gramophone-1.0.0.png.256x256_q95_crop.png)(https://github.com/SaxbyMod/TheMushroomKingdomMod/wiki/Gramophone)
+[![image](https://gcdn.thunderstore.io/live/repository/icons/SpookyTeam-Super_Mario_World_OST_Gramophone-1.0.0.png.256x256_q95_crop.png)(https://github.com/SaxbyMod/TheMushroomKingdomMod/wiki/Gramophone)]
